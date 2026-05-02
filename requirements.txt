@@ -1,0 +1,2 @@
+# CodeGraph has zero external dependencies - only Python standard library is required.
+# Python >= 3.8
